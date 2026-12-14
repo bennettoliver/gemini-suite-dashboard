@@ -1,0 +1,8 @@
+{
+  "extName": {
+    "message": "Gemini 全家桶用量面板"
+  },
+  "extDesc": {
+    "message": "正规读取可获取的真实算力配额（Antigravity 5h/周双池、GCP 赠金、Flow 积分、Drive/Colab）+ Google AI 全家桶一键入口。零 Playwright、零 Cookie 落盘。"
+  }
+}

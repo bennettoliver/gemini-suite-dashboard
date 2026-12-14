@@ -1,0 +1,8 @@
+{
+  "extName": {
+    "message": "Gemini Suite ダッシュボード"
+  },
+  "extDesc": {
+    "message": "正規に取得できる実際のクォータを表示（Antigravity 5時間/週間デュアルプール、GCPクレジット、Flowクレジット、Drive/Colab）+ Google AIスイートの統合ランチャー。Playwright不使用、Cookieの書き出しなし。"
+  }
+}
